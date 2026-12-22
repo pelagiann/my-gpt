@@ -5,6 +5,7 @@
 | 2026-12-22 | bigram | 16.8M | 3,000 | 3.566 | 3.568 | baseline: next token from current token only |
 | 2026-12-22 | average-only | 1.1M | 3,000 | 5.500 | 5.493 | uniform causal average, no Q/K/V |
 | 2026-12-22 | 1-head attention | 1.1M | 3,000 | 3.359 | 3.367 | one causal self-attention head, C=128 |
+| 2026-12-22 | GPT 4L-4H-128 | 1.3M | 3,000 | 2.060 | 2.066 | 4 blocks, 4 heads, C=128, pre-LN, weight tying |
 
 ## Samples
 
@@ -28,3 +29,10 @@
 - 'The dog was very loud and bigger. She laughed and forgot about the road by it\'s.\nTim jumped into the sea and looked and were playing in the water over. They make it."\nBob clapped hands and walked by his toy. He was warm and started to succeed down to be high here." He'
 - 'One day, Tom found a batteries, and warm blanket and growled and walked in the village walked, and filled a special tuna together. They wanted to see it with my wheels and warm and talk and could do things for others. Tim and Tom each other digging the round. They told the party it was'
 - '"Can I play too?" asked, if then he said Tom.\nThey saw a big, sharp!" Tom said. She shouted "Jane, I willaches Gsp,ah Tom and catch a few adventure are sweet tight, and you can help write. Why did her mom listen.\n" is scared you can made'
+
+### GPT 4L-4H-128
+- 'Once upon a time, there was a small bird. The bird had a question. It asked the big bear why cool lin better. The bird did not know what to do.\nSee why the grumpy bird said "Why don\'t you understand how big One day, can you like my question. Deby knew'
+- 'Lily wanted to play with Lily by herself. She said, "No, I don\'t like our things. It\'s too long. I don\'t know it was good."\nLily did not listen. She thought maybe it was fun. She said, "Let\'s play together. It\'s too. I know'
+- 'The dog was very hungry and took the case inside. She told him that they would remember what his mom would be able to pet it and put his toys away all over his pockets. After every day, her pocket was asleep.'
+- 'One day, Tom found a batter under the sea. He was so excited and excited. \nTom took his batteral! He took it into the yacht and showed it to his friends. Everyone saw him and could do things for him. Tom was surprised but he was also in the water. He told the batterer and'
+- '"Can I play too?" asked Tom.\n"No, I like my puppy, but I don\'t like it. It is my owner of the house. They are naughty and mean Tom and a cow. They are for you." Tom and Anna hug the lady. They hug the lady and gave them a hug. They made'
