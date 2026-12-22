@@ -6,6 +6,7 @@
 | 2026-12-22 | average-only | 1.1M | 3,000 | 5.500 | 5.493 | uniform causal average, no Q/K/V |
 | 2026-12-22 | 1-head attention | 1.1M | 3,000 | 3.359 | 3.367 | one causal self-attention head, C=128 |
 | 2026-12-22 | GPT 4L-4H-128 | 1.3M | 3,000 | 2.060 | 2.066 | 4 blocks, 4 heads, C=128, pre-LN, weight tying |
+| 2026-12-23 | GPT 6L-6H-384 | 12.3M | 30,000 | 1.287 | 1.308 | 492M tokens, warmup+cosine, bf16, clip 1.0 |
 
 ## Samples
 
@@ -36,3 +37,10 @@
 - 'The dog was very hungry and took the case inside. She told him that they would remember what his mom would be able to pet it and put his toys away all over his pockets. After every day, her pocket was asleep.'
 - 'One day, Tom found a batter under the sea. He was so excited and excited. \nTom took his batteral! He took it into the yacht and showed it to his friends. Everyone saw him and could do things for him. Tom was surprised but he was also in the water. He told the batterer and'
 - '"Can I play too?" asked Tom.\n"No, I like my puppy, but I don\'t like it. It is my owner of the house. They are naughty and mean Tom and a cow. They are for you." Tom and Anna hug the lady. They hug the lady and gave them a hug. They made'
+
+### GPT 6L-6H-384
+- 'Once upon a time, there was a small squash. The small squash was very original. It lived in a big garden with other plants. The small squash was not like the other plants. It was big and it loved to do the work.\nOne day, a little boy came to the garden. He saw the small squash and wanted to play with it. The small squash was happy and said, "No, I want to do the work." The little boy was not nice. He took the small squash from the small cactus and rolled it away.\nThe small squash could not do the work. It was sad'
+- 'Lily wanted to try the taste of the menu. She said, "Please, mom, can I take a little sip of this food?" Her mom smiled and said, "Yes, you can, you can take a little bite."\nLily gave the kid her favorite food to taste. After she finished the food, she felt much better. Then, she ate some of the food and felt happy. She played with her toys and had a great day.'
+- "The dog was very guilty when he thought about Tom's bossy cat. He knew he should not play with Tom for one day, and he wished he could be his friend again. Tom was a good cat, but he learned that it was better to enjoy what others have than listening to them."
+- 'One day, Tom found a big rag in the park. It was a new toy car, and he played with it all day. He said to Lily, "Look at my new toy car! It\'s so pretty!" Lily was very happy and wanted to play with the car too.\nTim\'s mom said, "You can play with the rag tonight." Tim thought it was a good idea, so he decided to play with the rag. They played with the red car, pushing it around, andushed its legs. They had a lot of fun.\nAt the end of the day, Tim\'s'
+- '"Can I play too?" asked Sue. Tim said, "Yes, come in!" They played with toys and had lots of fun. The moral of the story is to always share and be kind to everyone.'
