@@ -63,6 +63,8 @@ class CausalSelfAttention(nn.Module):
             if mask is not None:
                 scores = scores.masked_fill(~mask, float("-inf"))
             w = self.drop(F.softmax(scores, dim=-1))
+            if getattr(self, "keep_weights", False):                  # for inspecting heads (evaluate.py)
+                self.last_weights = w.detach()
             out = w @ v                                               # (B, H, T, dk)
         out = out.transpose(1, 2).contiguous().view(B, T, C)          # concatenate heads -> (B, T, C)
         return self.drop(self.proj(out))
