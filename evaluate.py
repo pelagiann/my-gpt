@@ -14,7 +14,7 @@ from data import DATA
 from gpt import load_model
 
 p = argparse.ArgumentParser()
-p.add_argument("--ckpt", default="runs/gpt_6L_384/ckpt.pt")
+p.add_argument("--ckpt", default="runs/gpt_6L_384_epoch/ckpt.pt")
 args = p.parse_args()
 
 tok = BPETokenizer.load(Path("tokenizer") / "bpe_4096.json")

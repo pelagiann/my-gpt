@@ -12,7 +12,7 @@ from bpe_tokenizer import EOT, BPETokenizer
 from gpt import load_model
 
 p = argparse.ArgumentParser()
-p.add_argument("--ckpt", default="runs/gpt_6L_384/ckpt.pt")
+p.add_argument("--ckpt", default="runs/gpt_6L_384_epoch/ckpt.pt")
 p.add_argument("--prompt", default="Once upon a time,")
 p.add_argument("--max_new", type=int, default=150)
 p.add_argument("--temperature", type=float, default=1.0)

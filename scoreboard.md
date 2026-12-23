@@ -7,6 +7,7 @@
 | 2026-12-22 | 1-head attention | 1.1M | 3,000 | 3.359 | 3.367 | one causal self-attention head, C=128 |
 | 2026-12-22 | GPT 4L-4H-128 | 1.3M | 3,000 | 2.060 | 2.066 | 4 blocks, 4 heads, C=128, pre-LN, weight tying |
 | 2026-12-23 | GPT 6L-6H-384 | 12.3M | 30,000 | 1.287 | 1.308 | 492M tokens, warmup+cosine, bf16, clip 1.0 |
+| 2026-12-23 | GPT 6L-6H-384 (gpt_6L_384_epoch) | 12.3M | 33,732 | 1.287 | 1.289 | 553M tokens, warmup+cosine, bf16, clip 1.0, shuffled batches, compiled |
 
 ## Samples
 
@@ -44,3 +45,10 @@
 - "The dog was very guilty when he thought about Tom's bossy cat. He knew he should not play with Tom for one day, and he wished he could be his friend again. Tom was a good cat, but he learned that it was better to enjoy what others have than listening to them."
 - 'One day, Tom found a big rag in the park. It was a new toy car, and he played with it all day. He said to Lily, "Look at my new toy car! It\'s so pretty!" Lily was very happy and wanted to play with the car too.\nTim\'s mom said, "You can play with the rag tonight." Tim thought it was a good idea, so he decided to play with the rag. They played with the red car, pushing it around, andushed its legs. They had a lot of fun.\nAt the end of the day, Tim\'s'
 - '"Can I play too?" asked Sue. Tim said, "Yes, come in!" They played with toys and had lots of fun. The moral of the story is to always share and be kind to everyone.'
+
+### GPT 6L-6H-384 (gpt_6L_384_epoch)
+- "Once upon a time, there was a poor bird. The bird had a nest in a big tree. The bird was very happy in the nest.\nOne day, the bird saw aSee in a tree. The bird went to look at the tree. One day, the bird saw a big rock. The bird wanted to go near the rock.\nThe bird got closer to the rock. As it got closer, the bird felt something soft on the tree. It was a big cat! The cat was eating the bird's nest. The bird was safe. The bird could not get the nest. The poor bird"
+- 'Lily wanted to try the jewelry too, but her mom said no. The store man smiled and gave it to Lily. He said that the jewelry was a fake necklace, just for her too! Lily felt silly but she waited.\nWhen they went back home, Tim took the fake necklace and ran away. Lily was very sad and cried. She did not get any more things that day.'
+- 'The dog was very funny. The man said "hello" to the dog. He wanted to attach the bird to him, so he asked his wife to come over. Tom and the cow became good friends. They played and had fun every day.\nBut then the man saw something else. He saw a big, hairy bird. The bird was stuck in a tree. The man and the cow tried to help the bird. They worked together, and the cat kept shouting. Finally, they did it! The man, the cow, and the hairy duck were very happy. They knew that they had helped'
+- 'One day, Tom found a big pile of coal hidden under his bed. He was so happy and thought the coal perfectly. Tom decided to call his friend, Sam, to watch him.\nSam came over and asked, "What are you doing, Tom?" Tom said, "I am using this coal to make a big heart on our adventure tonight." Sam thought it was a good idea and decided to come with him.\nAs the sun went down, Tom and Sam started their journey together, and they had a great time. They were so excited to find fun things to do together. And from that'
+- '"Can I play too?" asked Sue. Tim said, "Yes, let\'s play together!" They both started to surf the water. The water was delicate and soft. They took turns and had a fun time.\nAfter a while, they were tired but happy. They had fun surfing guessing together. Tim said, "I like helping you, Sue." Sue smiled and said, "I like helping you, Tim." They went home together, excited for the next time they would surf again.'

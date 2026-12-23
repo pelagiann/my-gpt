@@ -9,7 +9,7 @@ from bpe_tokenizer import BPETokenizer
 from gpt import load_model
 
 p = argparse.ArgumentParser()
-p.add_argument("--ckpt", default="runs/gpt_6L_384/ckpt.pt")
+p.add_argument("--ckpt", default="runs/gpt_6L_384_epoch/ckpt.pt")
 p.add_argument("--new_tokens", type=int, default=200)
 args = p.parse_args()
 

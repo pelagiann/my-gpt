@@ -11,7 +11,7 @@ import torch
 from bpe_tokenizer import EOT, BPETokenizer
 from gpt import load_model
 
-CKPT = "runs/gpt_6L_384/ckpt.pt"
+CKPT = "runs/gpt_6L_384_epoch/ckpt.pt"
 tok = BPETokenizer.load(Path(__file__).parent / "tokenizer" / "bpe_4096.json")
 model = load_model(Path(__file__).parent / CKPT)
 eos = tok.special[EOT]
